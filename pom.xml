@@ -56,11 +56,11 @@
             <artifactId>batik-transcoder</artifactId>
             <version>1.11</version>
         </dependency>
-        <dependency>
+        <!-- <dependency>
             <groupId>com.roubsite.extension</groupId>
             <artifactId>activiti-all</artifactId>
             <version>1.0.0</version>
-        </dependency>
+        </dependency> -->
         <dependency>
             <groupId>org.eclipse.ecf</groupId>
             <artifactId>org.objectweb.asm</artifactId>
